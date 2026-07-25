@@ -1,0 +1,112 @@
+[
+    {
+        "patient_id": 2,
+        "name": "Omar Raza",
+        "city": "Lahore",
+        "age": 35,
+        "gender": "male",
+        "height": 178,
+        "weight": 88,
+        "bmi": 27.8,
+        "verdict": "overweight"
+    },
+    {
+        "patient_id": 3,
+        "name": "Sara Ahmed",
+        "city": "Islamabad",
+        "age": 42,
+        "gender": "female",
+        "height": 158,
+        "weight": 70,
+        "bmi": 28.1,
+        "verdict": "overweight"
+    },
+    {
+        "patient_id": 4,
+        "name": "Ali Mustafa",
+        "city": "Multan",
+        "age": 50,
+        "gender": "male",
+        "height": 170,
+        "weight": 95,
+        "bmi": 32.9,
+        "verdict": "obese"
+    },
+    {
+        "patient_id": 5,
+        "name": "Nida Farooq",
+        "city": "Peshawar",
+        "age": 22,
+        "gender": "female",
+        "height": 162,
+        "weight": 54,
+        "bmi": 20.6,
+        "verdict": "normal"
+    },
+    {
+        "patient_id": 6,
+        "name": "Farhan Ali",
+        "city": "Quetta",
+        "age": 31,
+        "gender": "male",
+        "height": 180,
+        "weight": 76,
+        "bmi": 23.5,
+        "verdict": "normal"
+    },
+    {
+        "patient_id": 7,
+        "name": "Mariam Saeed",
+        "city": "Faisalabad",
+        "age": 29,
+        "gender": "female",
+        "height": 168,
+        "weight": 80,
+        "bmi": 28.3,
+        "verdict": "overweight"
+    },
+    {
+        "patient_id": 8,
+        "name": "Hamza Shah",
+        "city": "Rawalpindi",
+        "age": 46,
+        "gender": "male",
+        "height": 172,
+        "weight": 98,
+        "bmi": 33.1,
+        "verdict": "obese"
+    },
+    {
+        "patient_id": 9,
+        "name": "Zara Iqbal",
+        "city": "Sialkot",
+        "age": 38,
+        "gender": "female",
+        "height": 160,
+        "weight": 68,
+        "bmi": 26.6,
+        "verdict": "overweight"
+    },
+    {
+        "patient_id": 10,
+        "name": "Bilal Ahmed",
+        "city": "Hyderabad",
+        "age": 26,
+        "gender": "male",
+        "height": 175,
+        "weight": 68,
+        "bmi": 22.2,
+        "verdict": "normal"
+    },
+    {
+        "patient_id": 11,
+        "name": "Nilesh Nayak",
+        "city": "Gorakhpur",
+        "age": 23,
+        "gender": "Male",
+        "height": 1.79,
+        "weight": 60.0,
+        "bmi": 19.97,
+        "verdict": "Normal weight"
+    }
+]
